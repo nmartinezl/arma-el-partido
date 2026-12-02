@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arma tu partido</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="container">
+      <h1>Arma tu Partido</h1>
+    </header>
+
+    <main class="container">
+      <section>
+        <h2>Jugadores</h2>
+        <form id="form-jugador">
+          <label for="nombre-jugador">Nombre</label>
+          <input
+            type="text"
+            id="nombre-jugador"
+            name="nombre"
+            placeholder="Juan Callejero"
+            required
+          />
+
+          <label for="nivel-jugador">Nivel</label>
+          <select id="nivel-jugador" name="nivel" required>
+            <option value="" disabled selected>Elegi un nivel</option>
+            <option value="1">1 - Principiante</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">Avanzado</option>
+          </select>
+
+          <button type="submit">Agregar</button>
+        </form>
+        <ul id="lista-jugadores"></ul>
+      </section>
+
+      <section>
+        <h2>Partidos</h2>
+        <button type="button" id="btn-sortear">Sortear partidos</button>
+        <div id="contenedor-partidos"></div>
+      </section>
+
+      <section>
+        <h2>Tabla de posiciones</h2>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Pareja</th>
+              <th scope="col">PJ</th>
+              <th scope="col">PG</th>
+              <th scope="col">PP</th>
+              <th scope="col">Pts</th>
+            </tr>
+          </thead>
+          <tbody id="tabla-cuerpo"></tbody>
+        </table>
+      </section>
+    </main>
+
+    <footer class="container">Desarrollado por Grabit 2026</footer>
+  </body>
+</html>

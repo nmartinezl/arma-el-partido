@@ -1,12 +1,12 @@
 const jugadores = [
-    { nombre: "juan", nivel: 4 },
-    { nombre: "pedro", nivel: 6 },
-    { nombre: "pablo", nivel: 5 },
-    { nombre: "paco", nivel: 1 },
+  { nombre: "juan", nivel: 4 },
+  { nombre: "pedro", nivel: 6 },
+  { nombre: "pablo", nivel: 5 },
+  { nombre: "paco", nivel: 1 },
 ];
 
-function contarJugadores(listajug){
-    return listajug.length;
+function contarJugadores(listajug) {
+  return listajug.length;
 }
 
 console.log(contarJugadores(jugadores));
@@ -40,3 +40,15 @@ function avanzados(lista) {
 }
 
 console.log("avanzados:", avanzados(jugadores));
+
+function existeJugador(lista, nombreBuscado) {
+  for (const jugador of lista) {
+    if (jugador.nombre === nombreBuscado) {
+      return true;
+    }
+  }
+  return false;
+}
+
+console.log(existeJugador(jugadores, "pablo")); // true
+console.log(existeJugador(jugadores, "carlos")); // false
